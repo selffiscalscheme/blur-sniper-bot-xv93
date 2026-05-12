@@ -1,4 +1,4 @@
-# 
+# Enhance your NFT trading with high-frequency blur sniper bot | price-impact-analysis + bulk-purchases, the #1 blur sniper bot. Includes price-impact-analysis and bulk-purchases
 
 
 
